@@ -1,0 +1,38 @@
+.contact {
+  background: linear-gradient(180deg, #111, #1b1b1b);
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.15);
+  color: #fff;
+}
+
+.contact h2 {
+  color: #00ffff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+form {
+  background-color: rgba(20, 20, 20, 0.9);
+  border: 1px solid #0ff;
+  transition: all 0.3s ease;
+}
+
+form:hover {
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+}
+
+input,
+textarea {
+  border-radius: 8px;
+}
+
+button {
+  border-radius: 10px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+button:hover {
+  background-color: #0ff;
+  color: #000;
+  box-shadow: 0 0 15px #0ff;
+}

@@ -1,0 +1,26 @@
+.about {
+  color: #fff;
+  background: linear-gradient(180deg, #111, #1b1b1b);
+  border-radius: 15px;
+  padding: 3rem;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.about h2 {
+  color: #0ff;
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.about p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.about img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+}
